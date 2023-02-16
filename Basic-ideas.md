@@ -11,3 +11,13 @@ Game elements include:
 
 Game element ideas in the future:
 - Different breeds of chicken which unlock as you play the game. These can each have a different ability/ mechanic specific to them, which allows the player to interact with the world in different ways.
+
+
+
+Links to potential art work:
+https://opengameart.org/content/tuxemon-tileset
+https://opengameart.org/content/zelda-like-tilesets-and-sprites
+https://opengameart.org/content/rpg-tiles-cobble-stone-paths-town-objects
+https://opengameart.org/content/tiled-terrains
+https://opengameart.org/users/daneeklu
+https://opengameart.org/users/armm1998
